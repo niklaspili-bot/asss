@@ -1,5 +1,7 @@
 # Oud bowl ribs (21 and 7)
 
+> **Do not cut ribs from `ribs_N_templates.dxf`.** Those templates are drawn symmetrically about a straight centreline. The true flat shape curves sideways by up to 50 mm, and some ribs are up to 13 mm shorter. Use the flat blanks from [`../rib_unfolding`](../rib_unfolding/README.md) instead.
+
 `generate.py` builds an oud bowl and splits it into N ribs. It writes STEP solids and DXF cutting templates.
 
 ```
